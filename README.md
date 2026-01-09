@@ -1,0 +1,2 @@
+# learning-codeql
+Learning CodeQL
